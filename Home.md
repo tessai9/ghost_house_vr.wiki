@@ -1,5 +1,8 @@
 # Guideline
 
+## 文字・改行コード
+UTF-8 / LF
+
 ## branch名
 - 機能追加・改修
 
