@@ -8,6 +8,8 @@ UTF-8 / LF
 
     `feature/`
 
+  - おばけ画像、3Dモデル追加時は`feature/(画像タイトル)`でbranchを作成する
+
 - 不具合修正
 
     `issue/`
