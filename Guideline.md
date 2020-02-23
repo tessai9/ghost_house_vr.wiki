@@ -14,6 +14,13 @@ UTF-8 / LF
 
     `issue/`
 
+## Component
+
+- propsは以下の条件で定義する
+  - `type`を必ず指定する
+  - 必須な要素は`required: true`にする
+  - `required != true` であれば、defaultを定義する
+
 ## Pull Request
 - PR作成者以外でコードをレビューし、OKであればレビューした人がmergeする
 - タスクごとの粒度はそこまで細かく決めないので、PRのメッセージなどにどこまで対応したか書いていく
