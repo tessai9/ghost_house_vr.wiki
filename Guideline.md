@@ -29,11 +29,13 @@
 
 ## 開発時に使うコマンド
 
-### develop server
-`yarn serve`
+### develop server (webpack-dev-server)
+- `yarn serve`
+- `yarn serve:vr`
 
-### production build
+### production build (webpack)
 `yarn build`
 
-### lint and fix
-`yarn lint`
+### lint (eslint)
+- `yarn lint`
+- `yarn lint --fix`
