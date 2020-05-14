@@ -34,7 +34,8 @@
 - `yarn serve:vr`
 
 ### production build (webpack)
-`yarn build`
+- `yarn build`
+- `yarn build:dev`
 
 ### lint (eslint)
 - `yarn lint`
