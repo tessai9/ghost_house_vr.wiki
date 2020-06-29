@@ -13,7 +13,7 @@
 
 - 不具合修正
 
-    `issue/`
+    `bugfix/`
 
 ## Component
 - propsは以下の条件で定義する
