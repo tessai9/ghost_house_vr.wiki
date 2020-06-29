@@ -37,7 +37,7 @@
 - `yarn serve`
 - `yarn serve:vr`
 
-### production build (webpack)
+### build (webpack)
 - `yarn build`
 - `yarn build:dev`
 
